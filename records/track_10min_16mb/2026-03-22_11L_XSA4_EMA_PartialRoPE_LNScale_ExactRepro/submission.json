@@ -1,0 +1,16 @@
+{
+  "author": "Divyesh Thirukonda",
+  "github_id": "Divyesh-Thirukonda",
+  "name": "Exact reproduction path: 11L Partial RoPE + LN Scale + EMA + XSA4",
+  "blurb": "Preflight reproduction folder derived directly from the PR315 frontier record. Uses the reference train_gpt.py without custom codec or TTT additions. Intended only to recover exact throughput and score parity on the official Parameter Golf image before further experimentation.",
+  "date": "2026-03-22T00:00:00Z",
+  "val_loss": null,
+  "val_bpb": null,
+  "pre_quant_val_loss": null,
+  "pre_quant_val_bpb": null,
+  "int6_zstd_val_loss": null,
+  "int6_zstd_val_bpb": null,
+  "bytes_total": null,
+  "bytes_model_int6_zstd": null,
+  "bytes_code": null
+}
