@@ -1,0 +1,8 @@
+{
+  "name": "LeakyReLU + Legal Score-First TTT Port Candidate",
+  "author": "Divyesh Thirukonda",
+  "github_id": "Divyesh-Thirukonda",
+  "date": "2026-03-25",
+  "status": "experimental",
+  "blurb": "Port candidate that maps the current leaderboard-leading README ideas onto our PR315-derived 11-layer codebase. Includes LeakyReLU(0.5)^2 and a legal score-first chunked SGD TTT path, but has not yet been rerun on 8xH100 and makes no score claim."
+}
